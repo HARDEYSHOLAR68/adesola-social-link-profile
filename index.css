@@ -1,0 +1,136 @@
+body{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+section{
+    background-color: hsl(0, 0%, 12%);
+    /* border:4px solid rgb(240, 231, 231); */
+    border-radius: 15px;
+    margin: 150px 300px;
+    width: 250px;
+    color: rgb(253, 249, 249);
+    text-align: center;
+    padding: 8%;
+    padding-right:10%;
+    padding-bottom: 3%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+img{
+    border-radius: 100px;
+}
+
+h1{
+    font-weight: bolder;
+    font-size: xx-large;
+    margin-bottom: 10px;
+    padding: 0px;
+}
+
+.Location{
+    color: hsl(75, 94%, 57%);
+    font-weight: larger;
+    font-size: 95%;
+    font-weight: 400;
+    margin-top: 0px;
+}
+
+h3{
+    font-size: 98%;
+    font-weight: 200;
+}
+
+
+.Github{
+    background-color: hsl(0, 0%, 20%);
+    /* border: 2px solid hsl(0, 24%, 96%); */
+    border-radius: 9px;
+    width: 18rem;
+    padding: 4%;
+    margin: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    
+}
+
+.Mentor{
+    background-color: hsl(0, 0%, 20%);
+    /* border: 2px solid hsl(135, 55%, 40%); */
+    border-radius: 9px;
+    width: 18rem;
+    padding: 4%;
+    margin: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.Linkedin{
+    background-color: hsl(0, 0%, 20%);
+    /* border: 2px solid hsl(0, 6%, 90%); */
+    border-radius: 9px;
+    width: 18rem;
+    padding: 4%;
+    margin: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.Twitter{
+    background-color: hsl(0, 0%, 20%);
+    /* border: 2px solid hsl(0, 7%, 58%); */
+    border-radius: 9px;
+    width: 18rem;
+    padding: 4%;
+    margin: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.Instagram{
+    background-color: hsl(0, 0%, 20%);
+    /* border: 2px solid hsl(0, 52%, 41%); */
+    border-radius: 9px;
+     width: 18rem;
+    padding: 4%;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#Main div:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transform: scale(1.05);
+  }
+
+
+@media screen and (max-width: 480px) {
+    body{
+        padding: 20px;
+    }
+
+    section{
+        margin: 20px 0;
+        padding-right:10%;
+    }
+
+
+    .Github,
+    .Mentor,
+    .Linkedin,
+    .Twitter,
+    .Instagram {
+        width:15rem;
+        padding: ;
+        cursor: pointer;
+    }
+}
